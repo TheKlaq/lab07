@@ -84,6 +84,11 @@ void zadanie4() {
 		}
 		return suma / rozmiar;
 	}
+	srand(time(NULL));
+	int rozmiar;
+	cout << "podaj rozmiar tablicy: ";
+	cin >> rozmiar;
+
 
 
 
@@ -97,6 +102,7 @@ void zadanie4() {
 		zadanie2();
 		zadanie21();
 		zadanie3();
+		zadanie4();
  
 		
 	}
