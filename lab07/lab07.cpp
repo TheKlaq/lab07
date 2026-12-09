@@ -88,6 +88,7 @@ void zadanie4() {
 	int rozmiar;
 	cout << "podaj rozmiar tablicy: ";
 	cin >> rozmiar;
+	cout << endl;
 
 
 
