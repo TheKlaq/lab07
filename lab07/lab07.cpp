@@ -77,29 +77,29 @@ void zadanie3() {
 
 
 
-void zadanie4() {
-	cout << "ZADANIE 4" << endl;
-	double obliczSrednia(int* tablica, int rozmiar) {
-		double suma = 0;
-		for (int i = 0; i < rozmiar; i++) {
-			suma =suma + *tablica[i];
-		}
-		return suma / rozmiar;
-	}
-	srand(time(NULL));
-	int rozmiar;
-	cout << "podaj rozmiar tablicy: ";
-	cin >> rozmiar;
-	int* tablica = new int[rozmiar];
-	cout << "wylosowane liczby: ";
-	for (int i = 0; i < rozmiar; i++) {
-		tablica[i] = rand() % 100;
-		cout << tablica[i] << " ";
-	}
-	cout << endl;
-	cout << "srednia: " << obliczSrednia(tablica, rozmiar) << endl;
-
-}
+//void zadanie4() {
+//	cout << "ZADANIE 4" << endl;
+//	int obliczSrednia(int* tablica, int rozmiar) {
+//		double suma = 0;
+//		for (int i = 0; i < rozmiar; i++) {
+//			suma =suma + *tablica[i];
+//		}
+//		return suma / rozmiar;
+//	}
+//	srand(time(NULL));
+//	int rozmiar;
+//	cout << "podaj rozmiar tablicy: ";
+//	cin >> rozmiar;
+//	int* tablica = new int[rozmiar];
+//	cout << "wylosowane liczby: ";
+//	for (int i = 0; i < rozmiar; i++) {
+//		tablica[i] = rand() % 100;
+//		cout << tablica[i] << " ";
+//	}
+//	cout << endl;
+//	cout << "srednia: " << obliczSrednia(tablica, rozmiar) << endl;
+//
+//}
 
 	int main(){
 
@@ -107,7 +107,7 @@ void zadanie4() {
 		zadanie2();
 		zadanie21();
 		zadanie3();
-		zadanie4();
+		/*zadanie4();*/
  
 		
 	}
